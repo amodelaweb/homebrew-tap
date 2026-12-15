@@ -11,21 +11,21 @@ class ProtonMailMcp < Formula
   on_macos do
     on_arm do
       url "https://github.com/amodelaweb/proton-mail-mcp/releases/download/v1.0.1/proton-mail-mcp-1.0.1-aarch64-apple-darwin.tar.gz"
-      sha256 "150607769a21530e95b942db84739a33dd88ca1bcfaf6364da85e64ab1beec87"
+      sha256 "e74e5e1188ef975d0f1bb55015b22bbdc5b815a4847e4bd6629252325b87d59d"
     end
     on_intel do
       url "https://github.com/amodelaweb/proton-mail-mcp/releases/download/v1.0.1/proton-mail-mcp-1.0.1-x86_64-apple-darwin.tar.gz"
-      sha256 "53be88d8498fef0bb98ebe69f19dec810f741506da335cad780892a4ab237843"
+      sha256 "7ce0776928531c838fce67e600611827079efd7fda5ee457dc33a1032d9eafa7"
     end
   end
   on_linux do
     on_arm do
       url "https://github.com/amodelaweb/proton-mail-mcp/releases/download/v1.0.1/proton-mail-mcp-1.0.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6ea62a7c82c1bce85ce5e61fceb45c00a00792ce8536956ddcd03e8465144d0b"
+      sha256 "5c40a9da61761d564297ef5fadf326cfdcb7b6913ccf8a5297807a5ce11c6975"
     end
     on_intel do
       url "https://github.com/amodelaweb/proton-mail-mcp/releases/download/v1.0.1/proton-mail-mcp-1.0.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c0ea6e242ddd057ea17d5e2c460c1d2c45c359e37fd92a7f80b16d0f38895a67"
+      sha256 "83b873f5a6792d75bf7e7602c3a2dcf1eda7ec1b81bab9f8c8d0cb382e37ce94"
     end
   end
 
