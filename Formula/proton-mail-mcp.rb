@@ -5,27 +5,27 @@
 class ProtonMailMcp < Formula
   desc "CLI and MCP server for Proton Mail via Proton Bridge, with safety modes"
   homepage "https://github.com/amodelaweb/proton-mail-mcp"
-  version "1.5.0"
+  version "1.5.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/amodelaweb/proton-mail-mcp/releases/download/v1.5.0/proton-mail-mcp-1.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "6460dcf99efc1a425288668e5ba1a1eac82d43beb53279c6e2e1dc9065626e34"
+      url "https://github.com/amodelaweb/proton-mail-mcp/releases/download/v1.5.1/proton-mail-mcp-1.5.1-aarch64-apple-darwin.tar.gz"
+      sha256 "9cfe830c383fcb0af69bd958bfa1fb42261842dfbc7aa120003942add1f416aa"
     end
     on_intel do
-      url "https://github.com/amodelaweb/proton-mail-mcp/releases/download/v1.5.0/proton-mail-mcp-1.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "3b12b97d4e0d5a852fbd06ae3396ad9573bc86fed06d0eb81fcbc1edf29375f0"
+      url "https://github.com/amodelaweb/proton-mail-mcp/releases/download/v1.5.1/proton-mail-mcp-1.5.1-x86_64-apple-darwin.tar.gz"
+      sha256 "5ef94ce355d357cbd7b96cf51eae7eaf10fac899b96557de19bfa11c333c1a39"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/amodelaweb/proton-mail-mcp/releases/download/v1.5.0/proton-mail-mcp-1.5.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "691769d00a407637a9f0242e3ce0fff5a05900bcd28d7bc6c9e8db6ae833c761"
+      url "https://github.com/amodelaweb/proton-mail-mcp/releases/download/v1.5.1/proton-mail-mcp-1.5.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ef35e300d690eb2deeab79503a1c3749ac254de343dc9525524bb046fae2d09c"
     end
     on_intel do
-      url "https://github.com/amodelaweb/proton-mail-mcp/releases/download/v1.5.0/proton-mail-mcp-1.5.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fb7f96ce8d4bd8707e6e6d276ef657d335dbd84ba7d215fa17025ba35dde8c9f"
+      url "https://github.com/amodelaweb/proton-mail-mcp/releases/download/v1.5.1/proton-mail-mcp-1.5.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "53b199f5492b2fad6c0cf9a29d659e7cfd7e10495701244e9447bb876d4312ac"
     end
   end
 
